@@ -526,12 +526,12 @@ body.dark .project-card:hover {
    font-weight: 700;
 }
 
-.project-card__image--2easy {
+.project-card__image--authSalt {
    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
 }
 
-.project-card__image--2easy::after {
-   content: '2Easy';
+.project-card__image--authSalt::after {
+   content: 'authWithSalt';
 }
 
 .project-card__image--vodit {
